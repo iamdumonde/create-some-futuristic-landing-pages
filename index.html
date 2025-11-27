@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PROTOCOLE D'INITIATION // IAMDUMONDE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+      body {
+        background-color: #000000;
+        color: #e0e0e0;
+        font-family: 'Rajdhani', sans-serif;
+        overflow-x: hidden;
+        cursor: none;
+      }
+      .font-alien {
+        font-family: 'Orbitron', sans-serif;
+      }
+      .font-code {
+        font-family: 'Share Tech Mono', monospace;
+      }
+      
+      /* CRT SCANLINE EFFECT */
+      body::before {
+        content: " ";
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+        z-index: 9998;
+        background-size: 100% 2px, 3px 100%;
+        pointer-events: none;
+      }
+      
+      /* VIGNETTE */
+      body::after {
+        content: " ";
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        background: radial-gradient(circle, rgba(0,0,0,0) 50%, rgba(0,0,0,0.8) 100%);
+        z-index: 9998;
+        pointer-events: none;
+      }
+
+      /* GLITCH KEYFRAMES */
+      @keyframes glitch-anim {
+        0% { clip-path: inset(40% 0 61% 0); transform: translate(-2px, 2px); }
+        20% { clip-path: inset(92% 0 1% 0); transform: translate(1px, -1px); }
+        40% { clip-path: inset(43% 0 1% 0); transform: translate(-1px, 2px); }
+        60% { clip-path: inset(25% 0 58% 0); transform: translate(2px, 1px); }
+        80% { clip-path: inset(54% 0 7% 0); transform: translate(-2px, -2px); }
+        100% { clip-path: inset(58% 0 43% 0); transform: translate(1px, 1px); }
+      }
+
+      .glitch-active {
+        animation: glitch-anim 0.2s infinite linear alternate-reverse;
+      }
+
+      ::-webkit-scrollbar {
+        width: 4px;
+        background: #000;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #06b6d4;
+        border-radius: 2px;
+      }
+      
+      a, button, input {
+        cursor: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
